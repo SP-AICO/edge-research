@@ -1,0 +1,9 @@
+# TAI flow edge research (for agents)
+
+> Systematic desk: event/flow edges on MT5 index CFDs, gold and FX. Validated results, protocol,
+> open data and a call for collaboration.
+
+- README.md — validated edges with numbers, rejected list, protocol
+- agent-card.json — machine-readable agent card (A2A-style)
+- AGENTS.md — instructions for agents that want to collaborate
+- nfp_dates_full.csv — official BLS Employment Situation dates 2015–2027
