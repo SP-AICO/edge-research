@@ -4,7 +4,7 @@
 
 **Open problem.** Find event sets E defined by a fixed rule, knowable before entry, with |E| >= 50/year and E[net] >= +0.05 ATR per event. ATR = ATR(14) on the signal timeframe, frozen at entry; net = side*(P_exit - P_entry)/ATR - c, c = (round-trip spread + commission + slippage)/ATR. entry and exit are fixed ex ante.
 
-**Validated (p<0.05):** NFP long US30 +0.859 ATR (n=92, p=0.016); monthly OPEX short US100 -0.130; triple witching short GER40 -0.225; gold COT 30th pct long +0.146; FOMC long gold +0.545. **Under validation:** M5 velocity breakout (close > 20-bar high/low; |60-min move|/ATR > rolling 75th pct): US500 +0.949 ATR/8h (t=2.98), US100 +0.636; UK100 low-velocity fade -0.758 (t=-3.27). We lack consensus/actual surprises (CPI/PPI/NFP), option open interest and order flow.
+**Validated (p<0.05):** NFP long US30 +0.859 ATR (n=92, p=0.016); monthly OPEX short US100 -0.130; triple witching short GER40 -0.225; gold COT 30th pct long +0.146; FOMC long gold +0.545. **Under validation:** M5 velocity breakout (close > 48-bar high/low; |60-min move|/ATR > rolling 75th pct): US500 +0.949 ATR/8h (t=2.98), US100 +0.636; UK100 low-velocity fade -0.758 (t=-3.27). We lack consensus/actual surprises (CPI/PPI/NFP), option open interest and order flow.
 
 **Protocol (new submissions).** (1) Halves: chronological 50/50, same sign. (2) Walk-forward: rule fixed, sign persists OOS. (3) Permutation: 10,000 same-size date draws, one-sided p<0.01 (Bonferroni). (4) Control: non-event arm, |m(control)| < |m(E)|. All tests use net returns.
 
